@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My site</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="top-panel">
+        <div class="container panel-wrapper">
+            <nav class="panel-nav left-nav">
+                <a href="#hero" class="nav-link">Products</a>
+                <a href="#features" class="nav-link">Pricing</a>
+                <a href="#footer" class="nav-link">Community</a>
+            </nav>
+            <div class="panel-logo">Startup 3</div>
+            <nav class="panel-nav right-nav">
+                <a href="https://google.com" target="_blank" class="nav-link">Help</a>
+                <a href="#" class="nav-link login-link js-open-modal">Login</a>
+                <a href="#" class="btn btn-pink js-open-modal">Sign In</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="container">
+            <div class="hero-header">
+                <div class="hero-logo">Startup 3</div>
+                <nav class="hero-nav">
+                    <a href="#hero" class="active">Home</a>
+                    <a href="#features">Features</a>
+                    <a href="#footer">Blog</a>
+                    <a href="#features">Shop</a>
+                    
+                    <div class="search-container">
+                        <button class="search-icon" id="searchToggle" aria-label="Search">
+                            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="2"/>
+                                <path d="M11 11L15 15" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            </svg>
+                        </button>
+                        <input type="text" class="search-input" id="searchInput" placeholder="Search...">
+                    </div>
+                </nav>
+                <div class="hero-auth">
+                    <a href="#" class="hero-signin-link js-open-modal">Sign In</a>
+                    <a href="#" class="btn btn-turquoise js-open-modal">Sign In</a>
+                </div>
+            </div>
+
+            <div class="hero-content">
+                <h1 class="hero-title">Startup Framework</h1>
+                <p class="hero-subtitle">
+                    We made it so beautiful and simple. It combines landings, pages, blogs and shop screens. It is definitely the tool you need in your collection!
+                </p>
+                <div class="hero-actions">
+                    <button class="btn btn-large btn-turquoise" id="buyBtn">Purchase Now for $248</button>
+                    <a href="#features" class="link-more">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="features" class="features-section">
+        <div class="container">
+            <div class="features-header">
+                <h2 class="features-main-title">A high-quality solution for those who want a beautiful startup website quickly.</h2>
+                <p class="features-main-subtitle">
+                    Learn more about Startup in the light demo version. It has components from the full version, two great samples and documentation.
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-item">
+                    <h3 class="feature-item-title">Aligned to Grid</h3>
+                    <p class="feature-item-text">
+                        All elements are made with 12-column grid alignment, which significantly simplifies the process.
+                    </p>
+                </div>
+                <div class="feature-item">
+                    <h3 class="feature-item-title">Design to Layout</h3>
+                    <p class="feature-item-text">
+                        Draw your design in Photoshop and use layout tools to quickly animate your site.
+                    </p>
+                </div>
+                <div class="feature-item">
+                    <h3 class="feature-item-title">Responsive Layout</h3>
+                    <p class="feature-item-text">
+                        Our layout works perfectly on any modern platform, including mobile. You don’t need to create any extra code.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer id="footer" class="main-footer">
+        <div class="container footer-wrapper">
+            <nav class="footer-nav">
+                <a href="#hero">Portfolio</a>
+                <a href="#features">How it Works</a>
+                <a href="#features">Pricing</a>
+                <a href="#hero">About</a>
+                <a href="#footer">Contacts</a>
+            </nav>
+            <div class="footer-copyright">
+                © 2016 Designmodo. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+    <div class="modal-overlay" id="authModal">
+        <div class="modal-window">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <h3 class="modal-title">Sign In to Startup 3</h3>
+            <form id="authForm" onsubmit="return false;">
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required placeholder="name@example.com">
+                </div>
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" required placeholder="••••••••">
+                </div>
+                <button type="submit" class="btn btn-turquoise form-submit-btn">Continue</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
